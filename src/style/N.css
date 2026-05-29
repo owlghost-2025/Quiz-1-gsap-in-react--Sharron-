@@ -1,0 +1,42 @@
+.navbar-con {
+  background-color: #000000;
+  width: 100vw;
+  height: 72px;
+  position: sticky;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  top: 0;
+  z-index: 999;
+}
+
+.logo {
+  color: white;
+  margin: 8rem;
+  box-sizing: border-box;
+  font-size: clamp(14px, 2vw, 17px);
+}
+
+.gam-spasi-con {
+  display: flex;
+  gap: 2.5rem;
+}
+
+.gam-spasi-con a {
+  color: white;
+  font-size: clamp(14px, 2vw, 17px);
+}
+
+.btn-con button {
+  border: 1px solid #fff;
+  text-align: center;
+  color: #fff;
+  background-color: #000000;
+  cursor: pointer;
+  margin: 8rem;
+  box-sizing: border-box;
+  padding: 0.4rem 3em;
+  border-radius: 5px;
+  font-size: clamp(14px, 2vw, 17px);
+}
